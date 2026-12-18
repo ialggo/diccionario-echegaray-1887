@@ -12,3 +12,5 @@ Edición digital ligera, rápida y autocontenida en un único archivo HTML de lo
 
 ---
 *ialgarin & Google Gemini · 18 de diciembre de 2026 · Versión Beta 01*
+
+<img width="948" height="888" alt="diccionario" src="https://github.com/user-attachments/assets/072eb929-e966-405b-99bd-87102b7b7517" />
